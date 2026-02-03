@@ -3,7 +3,8 @@ numpy
 matplotlib
 seaborn
 tensorflow
-sklearn
+scikit-learn
 pandas
 streamlit
 Pillow
+opencv-python
